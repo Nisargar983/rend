@@ -22,5 +22,5 @@ spec:
           image: kd
           imagePullPolicy: IfNotPresent
           ports:
-            - containerPort: 80
+            - containerPort: 8080
 
